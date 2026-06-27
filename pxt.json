@@ -1,14 +1,42 @@
 {
     "name": "Gene101-Game-Project",
     "version": "0.0.0",
-    "files": [
-        "main.ts"
-    ],
-    "supportedTargets": [
-        "arcade"
-    ],
     "dependencies": {
         "device": "*"
     },
-    "testDependencies": {}
+    "files": [
+        "main.ts",
+        "tilemap.g.jres",
+        "tilemap.g.ts",
+        "main.py",
+        "images.g.jres",
+        "images.g.ts"
+    ],
+    "testDependencies": {},
+    "targetVersions": {
+        "target": "4.0.14",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj",
+    "palette": [
+        "#000000",
+        "#c0d1cc",
+        "#1D1D21",
+        "#43434F",
+        "#6B6B7A",
+        "#8B9BB4",
+        "#302C11",
+        "#A10000",
+        "#A10000",
+        "#FF7E00",
+        "#FFEC27",
+        "#FF004D",
+        "#00E436",
+        "#29ADFF",
+        "#83769C",
+        "#2f213b"
+    ]
 }
